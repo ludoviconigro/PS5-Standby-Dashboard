@@ -1,0 +1,31 @@
+# Dipendenze
+node_modules/
+vendor/
+
+# Build e output
+build/
+dist/
+out/
+coverage/
+*.log
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.turbo/
+
+# File di ambiente e credenziali locali
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor e sistema operativo
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
