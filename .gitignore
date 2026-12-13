@@ -15,6 +15,12 @@ coverage/
 .next/
 .nuxt/
 .turbo/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/*.sqlite3
+data/*.sqlite3-*
 
 # File di ambiente e credenziali locali
 .env

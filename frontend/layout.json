@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ora",
+      "title": "Ora",
+      "widgets": [
+        {"id": "orologio", "type": "clock", "position": {"column": 1, "row": 1}, "dimensions": {"columns": 6, "rows": 4}},
+        {"id": "gioco-corrente", "type": "game", "position": {"column": 7, "row": 1}, "dimensions": {"columns": 6, "rows": 5}},
+        {"id": "timer-sessione", "type": "session", "position": {"column": 1, "row": 5}, "dimensions": {"columns": 6, "rows": 2}}
+      ]
+    },
+    {
+      "id": "controlli",
+      "title": "Controlli",
+      "widgets": [
+        {"id": "stato-console", "type": "console-status", "position": {"column": 1, "row": 1}, "dimensions": {"columns": 12, "rows": 2}},
+        {"id": "comandi-console", "type": "controls", "position": {"column": 1, "row": 3}, "dimensions": {"columns": 12, "rows": 4}}
+      ]
+    }
+  ]
+}
